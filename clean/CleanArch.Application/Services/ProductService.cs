@@ -1,9 +1,9 @@
-﻿using CleanDocker.Application.Contarcts;
-using CleanDocker.Application.Dtos;
-using CleanDocker.Domain.Entities;
-using CleanDocker.Domain.Repositories;
+﻿using CleanArch.Application.Contarcts;
+using CleanArch.Application.Dtos;
+using CleanArch.Domain.Entities;
+using CleanArch.Domain.Repositories;
 
-namespace CleanDocker.Application.Services
+namespace CleanArch.Application.Services
 {
     public class ProductService(IProductRepository productRepository) : IProductService
     {

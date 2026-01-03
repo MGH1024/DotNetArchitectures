@@ -1,14 +1,14 @@
-﻿using CleanDocker.Application.Contarcts;
-using CleanDocker.Application.Dtos;
+﻿using CleanArch.Application.Contarcts;
+using CleanArch.Application.Dtos;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CleanDocker.Api.Controllers
+namespace CleanArch.Api.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
     public class ProductController(IProductService productService) : ControllerBase
     {
-        [HttpGet(("get-all-product"))]
+        [HttpGet("get-all-product")]
         public async Task<IActionResult> GetAllProducts(CancellationToken cancellationToken)
         {
             var res = await productService.GetAllProductAsync(cancellationToken);

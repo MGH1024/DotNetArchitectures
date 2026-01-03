@@ -1,6 +1,6 @@
-﻿using CleanDocker.Domain.Entities;
+﻿using CleanArch.Domain.Entities;
 
-namespace CleanDocker.Domain.Repositories
+namespace CleanArch.Domain.Repositories
 {
     public interface IProductRepository
     {

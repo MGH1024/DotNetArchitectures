@@ -1,7 +1,7 @@
-﻿using CleanDocker.Domain.Entities;
+﻿using CleanArch.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace CleanDocker.Infrastructure.Contexts
+namespace CleanArch.Infrastructure.Contexts
 {
     public class ProductDbContext : DbContext
     {

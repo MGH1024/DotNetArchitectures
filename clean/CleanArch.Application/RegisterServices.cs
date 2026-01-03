@@ -1,9 +1,9 @@
-﻿using CleanDocker.Application.Contarcts;
-using CleanDocker.Application.Services;
+﻿using CleanArch.Application.Contarcts;
+using CleanArch.Application.Services;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace CleanDocker.Application
+namespace CleanArch.Application
 {
     public static class RegisterServices
     {

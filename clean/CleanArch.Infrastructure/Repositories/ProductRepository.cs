@@ -1,9 +1,9 @@
-﻿using CleanDocker.Domain.Entities;
-using CleanDocker.Domain.Repositories;
-using CleanDocker.Infrastructure.Contexts;
+﻿using CleanArch.Domain.Entities;
+using CleanArch.Domain.Repositories;
+using CleanArch.Infrastructure.Contexts;
 using Microsoft.EntityFrameworkCore;
 
-namespace CleanDocker.Infrastructure.Repositories
+namespace CleanArch.Infrastructure.Repositories
 {
     internal class ProductRepository(ProductDbContext productDbContext) : IProductRepository
     {

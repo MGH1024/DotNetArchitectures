@@ -1,11 +1,11 @@
-﻿using CleanDocker.Domain.Repositories;
-using CleanDocker.Infrastructure.Contexts;
-using CleanDocker.Infrastructure.Repositories;
+﻿using CleanArch.Domain.Repositories;
+using CleanArch.Infrastructure.Contexts;
+using CleanArch.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace CleanDocker.Infrastructure
+namespace CleanArch.Infrastructure
 {
     public static class RegisterServices
     {

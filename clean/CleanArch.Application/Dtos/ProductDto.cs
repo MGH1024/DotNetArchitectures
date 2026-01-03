@@ -1,4 +1,4 @@
-﻿namespace CleanDocker.Application.Dtos
+﻿namespace CleanArch.Application.Dtos
 {
     public class ProductDto
     {

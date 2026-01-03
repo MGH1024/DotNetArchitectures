@@ -1,7 +1,7 @@
-﻿using CleanDocker.Application.Dtos;
-using CleanDocker.Domain.Entities;
+﻿using CleanArch.Application.Dtos;
+using CleanArch.Domain.Entities;
 
-namespace CleanDocker.Application.Contarcts
+namespace CleanArch.Application.Contarcts
 {
     public interface IProductService
     {

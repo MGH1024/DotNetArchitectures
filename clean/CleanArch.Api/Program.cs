@@ -1,5 +1,5 @@
-using CleanDocker.Infrastructure;
-using CleanDocker.Application;
+using CleanArch.Infrastructure;
+using CleanArch.Application;
 
 var builder = WebApplication.CreateBuilder(args);
 

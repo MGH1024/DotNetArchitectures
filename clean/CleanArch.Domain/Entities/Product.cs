@@ -1,4 +1,4 @@
-﻿namespace CleanDocker.Domain.Entities
+﻿namespace CleanArch.Domain.Entities
 {
     public class Product
     {
