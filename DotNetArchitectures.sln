@@ -23,6 +23,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionArch.Infrastructure", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionArch.Api", "onion\OnionArch.Api\OnionArch.Api.csproj", "{BAA059C5-BDD1-4D3F-9FC5-872FC7A3D779}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "threeLayer", "threeLayer", "{C240DF4F-1062-4109-8F4E-5FEC05449545}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThreeLayer.DataAccess", "threeLayer\ThreeLayer.DataAccess\ThreeLayer.DataAccess.csproj", "{4EE1C88D-04FC-4DBA-B640-7E6BC81F4408}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThreeLayer.Presentation", "threeLayer\ThreeLayer.Presentation\ThreeLayer.Presentation.csproj", "{E409E074-EFAA-4892-A65A-860BBFEA2F90}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ThreeLayer.BusinessLogic", "threeLayer\ThreeLayer.BusinessLogic\ThreeLayer.BusinessLogic.csproj", "{912BCCDE-7EA7-4772-9ED6-5B1E47A76A46}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -61,6 +69,18 @@ Global
 		{BAA059C5-BDD1-4D3F-9FC5-872FC7A3D779}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BAA059C5-BDD1-4D3F-9FC5-872FC7A3D779}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BAA059C5-BDD1-4D3F-9FC5-872FC7A3D779}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EE1C88D-04FC-4DBA-B640-7E6BC81F4408}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EE1C88D-04FC-4DBA-B640-7E6BC81F4408}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EE1C88D-04FC-4DBA-B640-7E6BC81F4408}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EE1C88D-04FC-4DBA-B640-7E6BC81F4408}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E409E074-EFAA-4892-A65A-860BBFEA2F90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E409E074-EFAA-4892-A65A-860BBFEA2F90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E409E074-EFAA-4892-A65A-860BBFEA2F90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E409E074-EFAA-4892-A65A-860BBFEA2F90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{912BCCDE-7EA7-4772-9ED6-5B1E47A76A46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{912BCCDE-7EA7-4772-9ED6-5B1E47A76A46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{912BCCDE-7EA7-4772-9ED6-5B1E47A76A46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{912BCCDE-7EA7-4772-9ED6-5B1E47A76A46}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -74,6 +94,9 @@ Global
 		{046CBCA3-D2C4-4A51-A4F4-B8F557F57566} = {BE7ABEE7-8DA9-46BC-9665-AFA2C53C74DF}
 		{D0C5CAA1-8DF7-423B-9792-B097C06A73F1} = {BE7ABEE7-8DA9-46BC-9665-AFA2C53C74DF}
 		{BAA059C5-BDD1-4D3F-9FC5-872FC7A3D779} = {BE7ABEE7-8DA9-46BC-9665-AFA2C53C74DF}
+		{4EE1C88D-04FC-4DBA-B640-7E6BC81F4408} = {C240DF4F-1062-4109-8F4E-5FEC05449545}
+		{E409E074-EFAA-4892-A65A-860BBFEA2F90} = {C240DF4F-1062-4109-8F4E-5FEC05449545}
+		{912BCCDE-7EA7-4772-9ED6-5B1E47A76A46} = {C240DF4F-1062-4109-8F4E-5FEC05449545}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FB8DCB7B-1535-4840-93AC-D80C2B16E450}
