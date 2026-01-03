@@ -35,24 +35,24 @@ High-level business rules must **not depend on low-level details** such as datab
 ```
 src
 │
-├── MyApp.Domain
+├── CleanArch.Domain
 │   ├── Entities
 │   ├── ValueObjects
 │   ├── DomainServices
 │   └── Interfaces
 │
-├── MyApp.Application
+├── CleanArch.Application
 │   ├── UseCases
 │   ├── DTOs
 │   ├── Interfaces
 │   └── Validators
 │
-├── MyApp.Infrastructure
+├── CleanArch.Infrastructure
 │   ├── Persistence
 │   ├── ExternalServices
 │   └── Messaging
 │
-└── MyApp.Api
+└── CleanArch.Api
     ├── Controllers
     ├── Filters
     └── DependencyInjection
@@ -60,7 +60,7 @@ src
 
 ---
 
-## 🟡 Domain Layer (`MyApp.Domain`)
+## 🟡 Domain Layer (`CleanArch.Domain`)
 
 **Responsibilities**
 - Core business logic
@@ -79,7 +79,7 @@ src
 
 ---
 
-## 🔵 Application Layer (`MyApp.Application`)
+## 🔵 Application Layer (`CleanArch.Application`)
 
 **Responsibilities**
 - Implements **use cases**
@@ -91,7 +91,7 @@ src
 
 ---
 
-## 🟠 Infrastructure Layer (`MyApp.Infrastructure`)
+## 🟠 Infrastructure Layer (`CleanArch.Infrastructure`)
 
 **Responsibilities**
 - Implements interfaces defined in Domain/Application
@@ -105,7 +105,7 @@ src
 
 ---
 
-## 🔴 API Layer (`MyApp.Api`)
+## 🔴 API Layer (`CleanArch.Api`)
 
 **Responsibilities**
 - Application entry point
@@ -171,20 +171,20 @@ Onion Architecture focuses on **domain-centric design** and enforces that all de
 ```
 src
 │
-├── MyApp.Domain
+├── OnionArch.Domain
 │   ├── Entities
 │   ├── ValueObjects
 │   └── Interfaces
 │
-├── MyApp.Application
+├── OnionArch.Application
 │   ├── Services
 │   └── DTOs
 │
-├── MyApp.Infrastructure
+├── OnionArch.Infrastructure
 │   ├── Persistence
 │   └── Integrations
 │
-└── MyApp.Api
+└── OnionArch.Api
 ```
 
 ## When to Use Onion Architecture
@@ -215,14 +215,14 @@ The **3-Layer Architecture** is a traditional and widely used approach, especial
 ```
 src
 │
-├── MyApp.Presentation
+├── ThreeLayerArch.Presentation
 │   └── Controllers / UI
 │
-├── MyApp.Business
+├── ThreeLayerArch.Business
 │   ├── Services
 │   └── Models
 │
-└── MyApp.Data
+└── ThreeLayerArch.Data
     ├── Repositories
     └── DbContext
 ```
